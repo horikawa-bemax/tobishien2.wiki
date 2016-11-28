@@ -1,7 +1,6 @@
 ## レイアウト構成
 下記の、1,2,3の順に重なる
 
-
 ## 1. activity_main.xml (R.layout.activity_main) メインアクティビティのレイアウト
 * RelativeLayout (R.id.activity_main) コンテンツView
   * linearLayout (R.id.scheduleLabel)
@@ -11,10 +10,8 @@
     * TextView (R.id.textView) ダミーテキスト
   * ScrollView (R.id.scheduleLabel) スクロールView。Cardレイアウトを並べる。
 
-
 ## 2. LinearLayout プログラムで動的に作成されるLinearLayout。1.のscrollViewの上に乗る。
 * LinearLayout() 
-
 
 
 以下の2つは、Cardのレイアウト。2.の上に乗る。
