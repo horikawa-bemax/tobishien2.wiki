@@ -9,6 +9,7 @@
     * ImageButton (R.id.imageButton) ダミーボタン
     * TextView (R.id.textView) ダミーテキスト
   * ScrollView (R.id.scheduleLabel) スクロールView。Cardレイアウトを並べる。
+![メインアクティビティのレイアウト](images/activity_main.JPG)
 
 ## 2. LinearLayout プログラムで動的に作成されるLinearLayout。1.のscrollViewの上に乗る。
 * LinearLayout() 
